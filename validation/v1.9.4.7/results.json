@@ -1,0 +1,34 @@
+{
+  "hrv_validation": [
+    35,
+    35
+  ],
+  "independent_benchmarks": [
+    16,
+    16
+  ],
+  "nonlinear_validation": [
+    29,
+    29
+  ],
+  "pressure_validation": [
+    58,
+    58
+  ],
+  "pressure_quality_validation": [
+    4,
+    4
+  ],
+  "artifact_eligibility_validation": [
+    10,
+    10
+  ],
+  "spectral_profile_validation": [
+    19,
+    19
+  ],
+  "protocol_checks": [
+    6,
+    6
+  ]
+}
