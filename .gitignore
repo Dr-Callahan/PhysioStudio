@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv*/
+build/
+dist/
+*.exe
+*.dat
+*.tsv
+*.csv
+*.xlsx
+*.xls
+*.hea
+*.zip
+.env*
+data/
+raw/
+research/private/
