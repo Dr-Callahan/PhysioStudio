@@ -1,0 +1,6 @@
+# Validation center
+No raw evidence has been imported yet. Distinguish mathematical verification, regression stability, synthetic performance, physiological validity and external investigator validation.
+
+For each test record: ID, metric, source commit, environment, reference method, approved input identifier/hash, prespecified tolerance, expected value, actual value, pass/fail, limitations, reproducibility command and reviewer.
+
+Previously reported v1.9.4.7 results (171 mathematical checks, six protocol checks, 930 regression comparisons) await attachment of underlying evidence. Prior 48CF31 comparison claims are unverified and must be rerun before citation. Do not upload confidential recordings.
