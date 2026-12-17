@@ -1,0 +1,5 @@
+# Changelog
+## Repository initialization — 2026-12-17
+Documentation baseline, roadmap revision 4 and scientific issue tracking. No application source imported or new scientific tests performed.
+## Reported application baseline v1.9.4.7
+Configurable recording-specific human/Yorkshire/custom spectral protocols; batch protocol isolation and explicit amendments. Historical release evidence to be imported and verified. This entry is not a Git release tag.
