@@ -1,0 +1,2 @@
+# Scientific methodology
+Planned measurement records for all 31 research outputs: exact export label, units, equation, preprocessing, parameters, eligibility, edge cases, source commit, references, validation IDs and limitations. No measurement is certified by this index. See [validation](../validation/README.md), [references](../references/README.md) and [publication gates](../PUBLICATION_CRITERIA.md).
