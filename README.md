@@ -18,4 +18,4 @@ Current reported development baseline: v1.9.4.7. Next: Phase 4, BRS reliability.
 ## Development
 [Source](src/README.md) · [Tests](tests/README.md) · [Installer](installer/README.md)
 
-No clinical use. No claim of comprehensive scientific validation or publication acceptance. Preserve provenance and evidence; obtain institutional clearance before uploading source or research data. Licensing and distribution rights remain unresolved.
+No clinical use. No claim of comprehensive scientific validation or publication acceptance. Preserve provenance and evidence; obtain institutional clearance before uploading source or research data. Licensing and distribution rights.
