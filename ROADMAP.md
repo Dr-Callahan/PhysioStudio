@@ -1,4 +1,4 @@
-# Master roadmap — revision 9
+# Master roadmap — revision 10
 18 December 2026. Development candidate v1.9.4.9 tested from the private clean build; source not yet imported.
 
 | Phase | Scope | Status / exit gate |
@@ -8,7 +8,7 @@
 | 3 | Species-specific spectral analysis | Protocols implemented; respiratory compatibility, estimator/interpolation sensitivity, duration and independent reference tests outstanding |
 | 4 | BRS reliability | Refinement implemented and regression passed (v1.9.4.8); scientific gate OPEN for independent adjudication, sufficiency, lag and uncertainty. [Audit](PHASE4_BRS_AUDIT.md) · [Refinement](PHASE4_BRS_REFINEMENT_v1948.md). |
 | 5 | Nonlinear standardization | Refinement implemented (v1.9.4.9), 460/460 targeted and 203/203 built-in assertions; 1,488/1,488 real research values preserved. Scientific gate OPEN (prospective scaling and independent validation). [Audit](docs/validation/PHASE5_NONLINEAR_AUDIT.md) · [Refinement](docs/validation/PHASE5_NONLINEAR_REFINEMENT_v1949.md). |
-| 6 | Independent scientific/statistical validation | All 31 outputs; held-out data, external investigators, prespecified tolerances, agreement, uncertainty, animal-level dependence, adversarial and regression tests; independent usability observation with diverse first-time users |
+| 6 | Independent scientific/statistical validation | In progress: Phase 6A numerical comparison 548/548 finite pass, 10 paired unavailable; detector/QC concern blocks exit; BRS sufficiency and FDCL interpretation remain unresolved. [Audit](validation/PHASE6A_HELDOUT_AUDIT.md). Next: detection and eligibility remediation, blinded annotation, fresh held-out animals, external investigators, prespecified agreement limits, uncertainty, animal-level dependence, adversarial and regression tests; independent usability observation. |
 | 7 | Scientific documentation repository | Collect evidence in parallel; publish accessible version-specific methods, references, tests, limitations and offline documentation after approval; quick-start, complete user manual, scientific methodology and troubleshooting guides, tested with new users |
 | 8 | Originality, IP, licensing and scientific contribution | Provenance, SBOM, licenses, ownership, distribution rights, comparator evaluation and demonstrated contribution |
 | 9 | Publication-ready release | Before release, full UI/UX consolidation with feature preservation, independent task-based usability testing, feedback and repeat testing; resolve critical findings; freeze source/dependencies, native Windows and clean-machine installer tests, manuscript, ethics, citation and archive |
