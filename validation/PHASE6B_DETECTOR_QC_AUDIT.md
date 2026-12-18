@@ -1,0 +1,12 @@
+# Phase 6B — detection diagnosis and quality-control safeguard
+18 December 2026. Private development candidate v1.9.5.0; baseline v1.9.4.9 retained. No public executable/source release. Phase 6 scientific gate remains OPEN.
+
+The diagnosis distinguished excessive initial noise thresholds and sparse-anchor recovery limits from apparent loss of ECG acquisition. Pressure activity is not an ECG annotation reference. No missing waveforms or markers were fabricated.
+
+A trial reducing the initial Noise-resistant MAD term from 4 to 3 improved missed detections in a diagnostic case; 32/33 real detector outputs were unchanged. Across 51 known-timing synthetic cases, original 6405 matched, 16 missed, 3 extras; trial 6409 matched, 12 missed, 4 extras. Both matched all 114 previously reviewed selected-window apices, not independent ground truth. The altered threshold was NOT incorporated; its newly selected apices and added synthetic false positive require blinded adjudication.
+
+The private candidate instead adds a conservative research eligibility gate for severe internal ECG intervals >=2 seconds and >=3 times neighboring median (absolute cutoff if fewer than four neighboring intervals). Unresolved gaps withhold all 31 research variables. The gate is not a clinical criterion, does not automatically exclude or generate peaks, and cannot be cleared by ordinary review acknowledgement. Correct missed markers or explicitly exclude confirmed unusable ECG ranges covering both bounding samples. Genuine pauses must not be excluded merely to clear the gate. Boundary gaps and independent validation remain open.
+
+Regression: 33 recordings, two modes, 66/66 identical ECG and pressure marker arrays and unchanged raw decoded waveforms; 64 unaffected runs, 1984/1984 research values exactly preserved including paired unavailable entries; two affected runs correctly withheld 62 previously finite outputs. 203/203 built-in checks and 34 targeted assertions passed. Syntax compilation passed; native Windows UI, batch dialog, workbook export and installer interaction not executed. No scientific or clinical validation claim.
+
+Next: blinded beat annotation and prospective additional untouched animals, native Windows workflow tests, gap/adjudication policies including boundary loss and true pauses, BRS sufficiency and FDCL scientific interpretation. No identifiers, recording-level values, source or raw waveforms are included. Detailed evidence remains private pending clearance.
