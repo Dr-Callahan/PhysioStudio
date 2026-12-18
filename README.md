@@ -1,7 +1,7 @@
 # PhysioStudio
 Independent physiological waveform analysis — investigational research software.
 
-Baseline: v1.9.4.9. Private test candidate: v1.9.5.1 (not released). Current phase: Phase 6, held-out scientific and statistical validation (gate open; Phase 6C engineering audit complete, scientific targets unmet). [Phase 6A audit](validation/PHASE6A_HELDOUT_AUDIT.md) · [Phase 6B audit](validation/PHASE6B_DETECTOR_QC_AUDIT.md) · [Phase 6C engineering audit](validation/PHASE6C_ENGINEERING_AUDIT.md). This public repository contains documentation; source and raw research data have not been imported.
+Baseline: v1.9.4.9. Private test candidate: v1.9.5.2 (not released). Current phase: Phase 6, held-out scientific and statistical validation (gate open; Phase 6C engineering audit complete, scientific targets unmet). [Phase 6A audit](validation/PHASE6A_HELDOUT_AUDIT.md) · [Phase 6B audit](validation/PHASE6B_DETECTOR_QC_AUDIT.md) · [Phase 6C engineering audit](validation/PHASE6C_ENGINEERING_AUDIT.md). This public repository contains documentation; source and raw research data have not been imported.
 
 ## Documentation
 - [Master roadmap](ROADMAP.md)
@@ -19,3 +19,5 @@ Baseline: v1.9.4.9. Private test candidate: v1.9.5.1 (not released). Current pha
 [Source](src/README.md) · [Tests](tests/README.md) · [Installer](installer/README.md)
 
 No clinical use. No claim of comprehensive scientific validation or publication acceptance. Preserve provenance and evidence; obtain institutional clearance before uploading source or research data. Licensing and distribution rights remain unresolved.
+
+Private UI test candidate v1.9.5.2: simplified batch display, retained Amend protocol, underlying session fields and scientific methods. 203/203 built-in mathematical assertions passed; native Windows UI and full recording regression remain pending. Phase 6 scientific gate remains open.
