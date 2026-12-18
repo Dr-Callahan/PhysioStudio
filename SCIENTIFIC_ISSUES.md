@@ -22,5 +22,8 @@ All items open pending documented resolution. Historical anonymized recording nu
 | SCI-017 | Statistical dependence of repeated measurements | 6 |
 | SCI-018 | Methodological reproducibility | 7 |
 | SCI-019 | Accessible scientific documentation | 7 |
+| SCI-020 | Held-out detector disagreement and prolonged-gap eligibility: publication gate blocker | 6 (also 1–2) |
+
+[Phase 6A audit](validation/PHASE6A_HELDOUT_AUDIT.md).
 
 Close only with version, test protocol, acceptance threshold, evidence link, result and reviewer sign-off.
