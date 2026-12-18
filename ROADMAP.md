@@ -1,4 +1,4 @@
-# Master roadmap — revision 7
+# Master roadmap — revision 8
 18 December 2026. Development candidate v1.9.4.8 tested from the private clean build; source not yet imported.
 
 | Phase | Scope | Status / exit gate |
@@ -7,7 +7,7 @@
 | 2 | Artifact eligibility | Partial: pressure adjudication, calibration evidence, artifact sensitivity and 48CF31 investigation outstanding |
 | 3 | Species-specific spectral analysis | Protocols implemented; respiratory compatibility, estimator/interpolation sensitivity, duration and independent reference tests outstanding |
 | 4 | BRS reliability | Refinement implemented and regression passed (v1.9.4.8); scientific gate OPEN for independent adjudication, sufficiency, lag and uncertainty. [Audit](PHASE4_BRS_AUDIT.md) · [Refinement](PHASE4_BRS_REFINEMENT_v1948.md). |
-| 5 | Nonlinear standardization | Investigation in progress: Entropy, LZ, symbolic dynamics, FDCL, FDDA, stationarity; scale, finite-sample and quantization sensitivity; investigate estimates outside theoretical bounds |
+| 5 | Nonlinear standardization | Investigation complete; refinement gate OPEN. 2,688/2,688 reference comparisons passed, 6 numerical guard failures, FDCL/FDDA interpretation unresolved. [Audit](docs/validation/PHASE5_NONLINEAR_AUDIT.md). Next: numerical guards, diagnostic interpretation and regression; no formula or release change yet. |
 | 6 | Independent scientific/statistical validation | All 31 outputs; held-out data, external investigators, prespecified tolerances, agreement, uncertainty, animal-level dependence, adversarial and regression tests; independent usability observation with diverse first-time users |
 | 7 | Scientific documentation repository | Collect evidence in parallel; publish accessible version-specific methods, references, tests, limitations and offline documentation after approval; quick-start, complete user manual, scientific methodology and troubleshooting guides, tested with new users |
 | 8 | Originality, IP, licensing and scientific contribution | Provenance, SBOM, licenses, ownership, distribution rights, comparator evaluation and demonstrated contribution |
