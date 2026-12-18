@@ -1,10 +1,10 @@
 # PhysioStudio
 Independent physiological waveform analysis — investigational research software.
 
-Current reported development baseline: v1.9.4.7. Next: Phase 4, BRS reliability. Repository is private; source and raw research data are not yet imported.
+Current development candidate: v1.9.4.9. Next: Phase 6, independent scientific and statistical validation. This public repository contains documentation; source and raw research data have not been imported.
 
 ## Documentation
-- [Master roadmap (revision 4)](ROADMAP.md)
+- [Master roadmap](ROADMAP.md)
 - [Scientific issues register](SCIENTIFIC_ISSUES.md) and [GitHub issues](../../issues)
 - [Publication criteria](PUBLICATION_CRITERIA.md)
 - [Scientific methodology](docs/README.md)
@@ -18,4 +18,4 @@ Current reported development baseline: v1.9.4.7. Next: Phase 4, BRS reliability.
 ## Development
 [Source](src/README.md) · [Tests](tests/README.md) · [Installer](installer/README.md)
 
-No clinical use. No claim of comprehensive scientific validation or publication acceptance. Preserve provenance and evidence; obtain institutional clearance before uploading source or research data. Licensing and distribution rights.
+No clinical use. No claim of comprehensive scientific validation or publication acceptance. Preserve provenance and evidence; obtain institutional clearance before uploading source or research data. Licensing and distribution rights remain unresolved.
