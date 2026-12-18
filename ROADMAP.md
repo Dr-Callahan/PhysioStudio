@@ -4,7 +4,7 @@
 | Phase | Scope | Status / exit gate |
 |---|---|---|
 | 1 | ECG detection and timing | Partial: blinded human annotation, localization error, 200 Hz quantization and low-RMSSD sensitivity outstanding |
-| 2 | Artifact eligibility | Partial: pressure adjudication, calibration evidence, artifact sensitivity and 48CF31 investigation outstanding |
+| 2 | Artifact eligibility | Partial: pressure adjudication, calibration evidence, artifact sensitivity and anonymized recording investigation outstanding |
 | 3 | Species-specific spectral analysis | Protocols implemented; respiratory compatibility, estimator/interpolation sensitivity, duration and independent reference tests outstanding |
 | 4 | BRS reliability | Refinement implemented and regression passed (v1.9.4.8); scientific gate OPEN for independent adjudication, sufficiency, lag and uncertainty. [Audit](PHASE4_BRS_AUDIT.md) · [Refinement](PHASE4_BRS_REFINEMENT_v1948.md). |
 | 5 | Nonlinear standardization | Refinement implemented (v1.9.4.9), 460/460 targeted and 203/203 built-in assertions; 1,488/1,488 real research values preserved. Scientific gate OPEN (prospective scaling and independent validation). [Audit](docs/validation/PHASE5_NONLINEAR_AUDIT.md) · [Refinement](docs/validation/PHASE5_NONLINEAR_REFINEMENT_v1949.md). |
