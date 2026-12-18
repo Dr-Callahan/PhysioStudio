@@ -1,5 +1,5 @@
 # Scientific issues register
-All items open pending documented resolution. Historical 48CF31 numerical claims require source verification and must not be treated as established evidence.
+All items open pending documented resolution. Historical anonymized recording numerical claims require source verification and must not be treated as established evidence.
 
 | ID | Issue | Phase |
 |---|---|---|
