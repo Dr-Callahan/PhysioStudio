@@ -1,5 +1,5 @@
-# Master roadmap — revision 12
-18 December 2026. Baseline v1.9.4.9; private test candidate v1.9.5.1 (not released); source not yet imported.
+# Master roadmap — revision 13
+18 December 2026. Baseline v1.9.4.9; private test candidate v1.9.5.2 (not released); source not yet imported.
 
 | Phase | Scope | Status / exit gate |
 |---|---|---|
@@ -17,3 +17,5 @@ Each phase requires literature review, prespecified criteria, implementation aud
 
 ## UI/UX release requirement (user directive)
 No existing functionality or scientific diagnostics may be removed during consolidation. Inventory and map every existing feature to its new location; streamline visual hierarchy, navigation, consistency, accessible controls and workflows without loss. Independently observe representative users installing, importing, selecting protocol, editing/reviewing peaks, calculating, batch processing, graphing, exporting and locating methodology without coaching. Record completion, errors, help requests, time and qualitative confusion; use findings to refine interface and guides. Verify parity of all features, scientific outputs, settings and sessions with regression tests before Phase 9 publication release. Usability evidence is distinct from scientific validation.
+
+Private UI test candidate v1.9.5.2: simplified batch display, retained Amend protocol, underlying session fields and scientific methods. 203/203 built-in mathematical assertions passed; native Windows UI and full recording regression remain pending. Phase 6 scientific gate remains open.
