@@ -1,12 +1,12 @@
-# Master roadmap — revision 4
-17 December 2026. Development baseline reported as v1.9.4.7; source not yet imported.
+# Master roadmap — revision 5
+18 December 2026. Development baseline v1.9.4.7 audited from the private clean build; source not yet imported.
 
 | Phase | Scope | Status / exit gate |
 |---|---|---|
 | 1 | ECG detection and timing | Partial: blinded human annotation, localization error, 200 Hz quantization and low-RMSSD sensitivity outstanding |
 | 2 | Artifact eligibility | Partial: pressure adjudication, calibration evidence, artifact sensitivity and 48CF31 investigation outstanding |
 | 3 | Species-specific spectral analysis | Protocols implemented; respiratory compatibility, estimator/interpolation sensitivity, duration and independent reference tests outstanding |
-| 4 | BRS reliability | Next: independent sequence detection, regression, lag, thresholds, overlap, sufficiency, uncertainty and pressure sensitivity |
+| 4 | BRS reliability | Audit completed; gate OPEN: 48/48 numerical reproduction, threshold roundoff fault, substantial lag/count/timing sensitivity; refinement and independent physiological validation next. [Phase 4 audit](PHASE4_BRS_AUDIT.md). |
 | 5 | Nonlinear standardization | Entropy, LZ, symbolic dynamics, FDCL, FDDA, stationarity; scale, finite-sample and quantization sensitivity; investigate estimates outside theoretical bounds |
 | 6 | Independent scientific/statistical validation | All 31 outputs; held-out data, external investigators, prespecified tolerances, agreement, uncertainty, animal-level dependence, adversarial and regression tests |
 | 7 | Scientific documentation repository | Collect evidence in parallel; publish accessible version-specific methods, references, tests, limitations and offline documentation after approval |
