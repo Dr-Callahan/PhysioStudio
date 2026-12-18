@@ -4,7 +4,7 @@
 | Phase | Scope | Status / exit gate |
 |---|---|---|
 | 1 | ECG detection and timing | Partial: blinded human annotation, localization error, 200 Hz quantization and low-RMSSD sensitivity outstanding |
-| 2 | Artifact eligibility | Partial: pressure adjudication, calibration evidence, artifact sensitivity and 48CF31 investigation outstanding |
+| 2 | Artifact eligibility | Partial: pressure adjudication, calibration evidence, artifact sensitivity and anonymized recording investigation outstanding |
 | 3 | Species-specific spectral analysis | Protocols implemented; respiratory compatibility, estimator/interpolation sensitivity, duration and independent reference tests outstanding |
 | 4 | BRS reliability | Next: independent sequence detection, regression, lag, thresholds, overlap, sufficiency, uncertainty and pressure sensitivity |
 | 5 | Nonlinear standardization | Entropy, LZ, symbolic dynamics, FDCL, FDDA, stationarity; scale, finite-sample and quantization sensitivity; investigate estimates outside theoretical bounds |
