@@ -1,4 +1,6 @@
 # Changelog
+## Documentation update — 2026-12-18
+Phase 6C engineering audit, roadmap revision 12, and scientific issues. Private candidate v1.9.5.1 is not a release; source not imported.
 ## Repository initialization — 2026-12-17
 Documentation baseline, roadmap revision 4 and scientific issue tracking. No application source imported or new scientific tests performed.
 ## Reported application baseline v1.9.4.7
