@@ -1,7 +1,7 @@
 # PhysioStudio
 Independent physiological waveform analysis — investigational research software.
 
-Current development candidate: v1.9.4.9. Next: Phase 6, independent scientific and statistical validation. This public repository contains documentation; source and raw research data have not been imported.
+Current development candidate: v1.9.4.9. Current phase: Phase 6, held-out scientific and statistical validation (gate open; detector/QC concern identified). [Phase 6A audit](validation/PHASE6A_HELDOUT_AUDIT.md). This public repository contains documentation; source and raw research data have not been imported.
 
 ## Documentation
 - [Master roadmap](ROADMAP.md)
