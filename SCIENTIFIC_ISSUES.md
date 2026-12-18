@@ -23,10 +23,11 @@ All items open pending documented resolution. Historical anonymized recording nu
 | SCI-018 | Methodological reproducibility | 7 |
 | SCI-019 | Accessible scientific documentation | 7 |
 | SCI-020 | Held-out detector disagreement and prolonged-gap eligibility: publication gate blocker; private safeguard tested, detector trial not adopted after stress testing; boundary safeguard regression passed, short-gap misses and native UI verification outstanding | 6 (also 1–2) |
-
 | SCI-021 | Synthetic detector sensitivity below target despite gap safeguard; independent annotation and fresh animal validation required | 6 (also 1) |
-| SCI-022 | BRS sequence eligibility sensitive to ECG sample quantization; prospective threshold and uncertainty evaluation required | 4, 6 |
+| SCI-022 | BRS sequence eligibility sensitive to ECG sample quantization; prospective threshold and uncertainty evaluation required | 4, 6 | 
+| SCI-023 | Mixed-polarity QRS localization and classifier false flags; independent annotations required | 6D |
+| SCI-024 | Separate confirmed NN vs all-beat RR eligibility, transparent correction sensitivity and BRS-specific rules | 6D |
 
-[Phase 6A audit](validation/PHASE6A_HELDOUT_AUDIT.md) · [Phase 6B audit](validation/PHASE6B_DETECTOR_QC_AUDIT.md) · [Phase 6C engineering audit](validation/PHASE6C_ENGINEERING_AUDIT.md).
+[Phase 6A audit](validation/PHASE6A_HELDOUT_AUDIT.md) · [Phase 6B audit](validation/PHASE6B_DETECTOR_QC_AUDIT.md) · [Phase 6C engineering audit](validation/PHASE6C_ENGINEERING_AUDIT.md) · [Phase 6D1 investigation](validation/PHASE6D1_BEAT_AUDIT.md).
 
 Close only with version, test protocol, acceptance threshold, evidence link, result and reviewer sign-off.
