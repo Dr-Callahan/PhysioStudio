@@ -1,7 +1,7 @@
 # PhysioStudio
 Independent physiological waveform analysis — investigational research software.
 
-Baseline: v1.9.4.9. Private test candidate: v1.9.5.2 (not released). Current phase: Phase 6, held-out scientific and statistical validation (gate open; Phase 6D3 adaptive detector engineering; scientific targets unmet). [Phase 6A audit](validation/PHASE6A_HELDOUT_AUDIT.md) · [Phase 6B audit](validation/PHASE6B_DETECTOR_QC_AUDIT.md) · [Phase 6C engineering audit](validation/PHASE6C_ENGINEERING_AUDIT.md) · [Phase 6D1 investigation](validation/PHASE6D1_BEAT_AUDIT.md) · [Phase 6D2 refinement audit](validation/PHASE6D2_REFINEMENT_AUDIT.md) · [Phase 6D3 adaptive detector audit](validation/PHASE6D3_ADAPTIVE_DETECTOR_AUDIT.md). This public repository contains documentation; source and raw research data have not been imported.
+Baseline: v1.9.4.9. Private test candidate: v1.9.5.2 (not released). Current phase: Phase 6, held-out scientific and statistical validation (gate open; Phase 6D3b interbeat discrimination and fiducial investigation; scientific targets unmet). [Phase 6A audit](validation/PHASE6A_HELDOUT_AUDIT.md) · [Phase 6B audit](validation/PHASE6B_DETECTOR_QC_AUDIT.md) · [Phase 6C engineering audit](validation/PHASE6C_ENGINEERING_AUDIT.md) · [Phase 6D1 investigation](validation/PHASE6D1_BEAT_AUDIT.md) · [Phase 6D2 refinement audit](validation/PHASE6D2_REFINEMENT_AUDIT.md) · [Phase 6D3 adaptive detector audit](validation/PHASE6D3_ADAPTIVE_DETECTOR_AUDIT.md) · [Phase 6D3b interbeat audit](validation/PHASE6D3B_INTERBEAT_AUDIT.md). This public repository contains documentation; source and raw research data have not been imported.
 
 ## Documentation
 - [Master roadmap](ROADMAP.md)
