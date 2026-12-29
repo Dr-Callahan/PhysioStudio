@@ -1,5 +1,9 @@
 # Changelog
 
+## Phase 6D18 batch regression — 2026-12-29
+- D18 headless batch regression passed 558/558 research output slots (556 finite, two paired unavailable); eight disposable edits and undo, pressure re-pairing, same-process isolation, severe-gap withholding and no-bridge eligibility passed. Native UI integration and independent annotation pending; no release or automatic detector change. [Phase 6D18 batch regression](validation/PHASE6D18_BATCH_REGRESSION.md).
+- Actual baseline batch calculation function and single analysis core tested headlessly. Independent arithmetic and native pressure extrema checks passed. Native batch UI orchestration, persistence and exports not executed; private baseline unchanged.
+
 ## Phase 6D17 reviewer integrity and detector challenge — 2026-12-29
 - Exact native-sample reviewer state prototype: 12/12 headless controls. Session-boundary amendment D17b: 8/8 including historical collision control; exact replay/undo of eight prior development proposals on disposable copies verified for both prototypes.
 - D16 automatic candidate failed broader frozen stress gates after a late T counterexample; promotion withheld. Review-only queue passed limited generated criteria, not independently adjudicated. Fixed D13 chain and private v1.9.5.2 untouched.
