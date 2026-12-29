@@ -1,5 +1,9 @@
 # Changelog
 
+## Phase 6D20 pressure context and reference preparation — 2026-12-29
+- D20 pressure-context routine simulation gate and headless integrity checks passed (180/180 perfusing, 0/44 false candidates associated in routine traces; 24/44 false association under pressure artifact). All 30,720 existing markers and 558/558 research slots unchanged; clock offset sensitivity precludes automatic use. D20b prepared 17 blinded development windows; no independent labels yet. [Phase 6D20 pressure-context audit](validation/PHASE6D20_PRESSURE_CONTEXT.md).
+- No pressure-derived R-R or automatic eligibility; private baseline, fixed detector and held-out data unchanged.
+
 ## Phase 6D19 T-wave discrimination — 2026-12-29
 - D19 sharpness trial failed benefit (zero changes); D19b recurring monophasic morphology passed initial generated gates but D19c genuine premature-beat challenge removed 409 matched events and lost 818 correct interval identities across modes. Both rejected for automatic use. Nine development recordings checked; two unique unadjudicated suggestions, no data/production changes. [Phase 6D19 T-wave discrimination audit](validation/PHASE6D19_T_WAVE_DISCRIMINATION.md).
 - No release, new optional toggles or BP-derived timing. Existing reviewer retained; user reports interface works, native regression evidence remains pending.
