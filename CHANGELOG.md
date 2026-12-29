@@ -1,5 +1,9 @@
 # Changelog
 
+## Phase 6D15 interval integrity development — 2026-12-29
+- Frozen ECG-only R-R interval guard passed engineering criteria, reducing incorrect eligible intervals in generated artifact tests by 76.47% Standard / 76.00% NR while retaining about 98.6% of correct intervals in corruption cases. Residual incorrect intervals remain; no recovery or production adoption claim.
+- Controlled perturbations on nine previously inspected development recordings and descriptive pressure timing audit completed. No pressure-derived R-R, automatic metric exclusions or changes to the fixed D13 chain. [Phase 6D15 interval integrity audit](validation/PHASE6D15_INTERVAL_INTEGRITY.md).
+
 ## Phase 6D14 experimental development — 2026-12-29
 - Native signed-lobe recovery evaluated against frozen specificity and benefit gates; rejected. Biphasic T counterexample and excessive ambiguity burden documented.
 - Fixed D13 automatic pipeline and private v1.9.5.2 unchanged; no new release or UI switches.
