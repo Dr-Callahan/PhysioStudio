@@ -17,3 +17,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D16
 [Phase 6D16 weak-beat and reviewer audit](PHASE6D16_WEAK_BEAT_REVIEWER.md): frozen recovery and reviewer queue engineering results, residual missed events, real descriptive checks, separate reviewer snap diagnostic. No independent accuracy claim or production change.
+
+## Phase 6D17
+[Phase 6D17 reviewer integrity and adversarial audit](PHASE6D17_REVIEWER_INTEGRITY.md): exact-sample state transaction and session-scoped controls, disposable replay, broader D16 counterexample, and unresolved downstream integration. No production or independent accuracy claim.

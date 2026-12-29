@@ -1,5 +1,10 @@
 # Changelog
 
+## Phase 6D17 reviewer integrity and detector challenge — 2026-12-29
+- Exact native-sample reviewer state prototype: 12/12 headless controls. Session-boundary amendment D17b: 8/8 including historical collision control; exact replay/undo of eight prior development proposals on disposable copies verified for both prototypes.
+- D16 automatic candidate failed broader frozen stress gates after a late T counterexample; promotion withheld. Review-only queue passed limited generated criteria, not independently adjudicated. Fixed D13 chain and private v1.9.5.2 untouched.
+- No native UI, full calculation engine or release changes. [Phase 6D17 reviewer integrity and adversarial audit](validation/PHASE6D17_REVIEWER_INTEGRITY.md).
+
 ## Phase 6D16 weak-beat and reviewer development — 2026-12-29
 - Separate weak ECG recovery and targeted review candidate passed frozen generated-test gates: +22 correct consecutive intervals per mode, with 11 added events; 3/3 targeted residual weak events reached by suggestions per mode. Six unadjudicated full real-development proposals; no production adoption.
 - Separate headless reviewer click diagnostic found 30 ms displacement in two constructed cases; plan exact native-sample confirmation and downstream recalculation checks. [Phase 6D16 weak-beat and reviewer audit](validation/PHASE6D16_WEAK_BEAT_REVIEWER.md).
