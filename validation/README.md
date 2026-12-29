@@ -38,3 +38,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D23
 [Phase 6D23 artifact sensitivity audit](PHASE6D23_ARTIFACT_SENSITIVITY.md): frozen marker perturbation study with actual research calculation engine, HRV and MSE sensitivity, BRS sequence sufficiency concern, engineering gates and limitations.
+
+## Phase 6D24
+[Phase 6D24 native fiducial audit](PHASE6D24_FIDUCIAL_UNCERTAINTY.md): frozen ECG-only review uncertainty, artificial localization displacement challenge, workload failure and post-hoc priority decomposition.
