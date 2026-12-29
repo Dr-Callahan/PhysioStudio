@@ -23,3 +23,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D18
 [Phase 6D18 batch regression](PHASE6D18_BATCH_REGRESSION.md): actual headless batch/single numerical parity, disposable reviewer replay, pressure pairing, gap and isolation controls. GUI integration pending; no production or annotation accuracy claim.
+
+## Phase 6D19
+[Phase 6D19 T-wave discrimination audit](PHASE6D19_T_WAVE_DISCRIMINATION.md): separate frozen morphology experiments and adverse recurring premature-beat challenge; both rejected. No independent accuracy claim or release.
