@@ -35,3 +35,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D22
 [Phase 6D22 exact reviewer integration](PHASE6D22_EXACT_REVIEWER_INTEGRATION.md): private application candidate, exact sample selection, local pressure re-pairing, headless single/batch regression and limits.
+
+## Phase 6D23
+[Phase 6D23 artifact sensitivity audit](PHASE6D23_ARTIFACT_SENSITIVITY.md): frozen marker perturbation study with actual research calculation engine, HRV and MSE sensitivity, BRS sequence sufficiency concern, engineering gates and limitations.
