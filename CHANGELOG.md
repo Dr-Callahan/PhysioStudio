@@ -1,5 +1,9 @@
 # Changelog
 
+## Phase 6D16 weak-beat and reviewer development — 2026-12-29
+- Separate weak ECG recovery and targeted review candidate passed frozen generated-test gates: +22 correct consecutive intervals per mode, with 11 added events; 3/3 targeted residual weak events reached by suggestions per mode. Six unadjudicated full real-development proposals; no production adoption.
+- Separate headless reviewer click diagnostic found 30 ms displacement in two constructed cases; plan exact native-sample confirmation and downstream recalculation checks. [Phase 6D16 weak-beat and reviewer audit](validation/PHASE6D16_WEAK_BEAT_REVIEWER.md).
+
 ## Phase 6D15 interval integrity development — 2026-12-29
 - Frozen ECG-only R-R interval guard passed engineering criteria, reducing incorrect eligible intervals in generated artifact tests by 76.47% Standard / 76.00% NR while retaining about 98.6% of correct intervals in corruption cases. Residual incorrect intervals remain; no recovery or production adoption claim.
 - Controlled perturbations on nine previously inspected development recordings and descriptive pressure timing audit completed. No pressure-derived R-R, automatic metric exclusions or changes to the fixed D13 chain. [Phase 6D15 interval integrity audit](validation/PHASE6D15_INTERVAL_INTEGRITY.md).

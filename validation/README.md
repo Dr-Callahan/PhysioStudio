@@ -14,3 +14,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D15
 [Phase 6D15 interval integrity and pressure audit](PHASE6D15_INTERVAL_INTEGRITY.md): frozen engineering trial, interval identity/timing and coverage, controlled perturbation comparisons, pressure feasibility and residual limitations. No independent accuracy claim or production changes.
+
+## Phase 6D16
+[Phase 6D16 weak-beat and reviewer audit](PHASE6D16_WEAK_BEAT_REVIEWER.md): frozen recovery and reviewer queue engineering results, residual missed events, real descriptive checks, separate reviewer snap diagnostic. No independent accuracy claim or production change.
