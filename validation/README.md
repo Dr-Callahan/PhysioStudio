@@ -41,3 +41,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D24
 [Phase 6D24 native fiducial audit](PHASE6D24_FIDUCIAL_UNCERTAINTY.md): frozen ECG-only review uncertainty, artificial localization displacement challenge, workload failure and post-hoc priority decomposition.
+
+## Phase 6D25
+[Phase 6D25 automatic correction audit](PHASE6D25_AUTOMATIC_CORRECTION.md): frozen ECG-only move-only automatic correction, post-hoc combined residual review, paired research calculation effects, coverage gate failure and limitations.
