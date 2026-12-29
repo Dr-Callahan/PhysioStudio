@@ -1,5 +1,9 @@
 # Changelog
 
+## Phase 6D25 automatic correction-first — 2026-12-29
+
+- D25 correction-first ECG-only experimental stage: 224/486 controlled development timing displacements restored exactly, no wrong moves or untouched-marker changes; combined existing ECG flags and residual audit flagged all 262 remaining in a separately frozen post-hoc replay. 3,120 generated displacements restored; 558/558 baseline slots unchanged. WITHHELD (13/15 frozen gates): single 20ms and distributed 10ms correction coverage failed; residual BRS sensitivity and review workload unresolved. No detector promotion, release or independent annotation claim. [Phase 6D25 automatic correction audit](validation/PHASE6D25_AUTOMATIC_CORRECTION.md).
+
 ## Phase 6D24 native fiducial uncertainty — 2026-12-29
 
 - D24 ECG-only native fiducial review audit: 12/12 controls, 558/558 unchanged calculation slots, 5,920 generated exact markers unflagged and 17,760 artificial displacements flagged. In development replay, 139/139, 132/139 and 139/139 previously clear shifted anchors flagged at ±5/10/20 ms. Original full audit WITHHELD: 2,186/30,720 baseline ambiguity warnings (7.12%, worst 30.29%) exceeded frozen workload gates. Post-hoc hard-vs-ambiguity decomposition promising, not adopted. No marker or detector change; independent labels pending. [Phase 6D24 native fiducial audit](validation/PHASE6D24_FIDUCIAL_UNCERTAINTY.md).
