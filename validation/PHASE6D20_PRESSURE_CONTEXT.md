@@ -1,0 +1,10 @@
+# Phase 6D20 — pressure context and reference preparation (2026-12-29)
+
+**Engineering context experiment passed routine gate; no detector adoption.** The fixed D13 and private v1.9.5.2 remain unchanged. Stop morphology-only threshold iteration and pursue reference-grounded development.
+
+- Pressure-derived upstroke candidates extracted on the nominal native 100 Hz grid, using reciprocal-unique local association and separate calibration region. Routine generated test: 180/180 perfusing and 0/44 false candidates associated. Variable lag: 71/180 perfusing associated; weak pulse 144/180; all 24 nonperfusing true ECG candidates preserved, none corroborated. Pressure artifact generated 24/44 false associations (shared scenario was identical construction, not independent evidence). Flat/invalid pressure abstained. Association is not a proven physiological link, no independent precision claim or pulse-onset accuracy claim.
+- All nine previously inspected development recordings, both modes: 30,720 existing ECG markers and 558/558 research result slots (556 finite, two paired unavailable) unchanged after isolated context calculation; actual headless single/batch analysis used. Real nominal pressure lag 50–225 ms; ±60 ms clock offset perturbations changed many status outputs; relative timebase unverified. No pressure-generated, moved or deleted beat; no automatic eligibility or metric effect.
+- 17 focused randomized ECG-only development windows, 8 targeted and 9 control, cover 10 prior unique proposals. Private waveform excerpts and key segregated; no data published. Independent event/fiducial and unavailable-region annotations not yet obtained; packet preparation only.
+- Next: use independent blinded reference labels to guide the next ECG detector modification; keep held-out subject sealed until protocol and detector frozen. Pressure is review-only context pending verified timing; do not use it as a veto or substitute. No additional toggles, no production release. Native UI regression evidence remains pending; user reports interface works.
+
+Scientific validation remains open.
