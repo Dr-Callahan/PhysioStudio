@@ -1,4 +1,12 @@
 # Changelog
+
+## Phase 6D13 experimental development — 2026-12-29
+- Archived D5–D13 development evidence summarized; baseline v1.9.5.2 source SHA-256 and D13 frozen manifests rechecked.
+- Automatic headless development chain: D9 corroboration, D10 move-only, D11 bank-only; no new feature toggles.
+- D8, D12, D12b and D13 failed frozen gates; D11 close withheld after narrow-T regression. D10 artifact branch not adopted.
+- Archived engineering checks: 18/18 exact arrays, 72/72 fallback checks, 4/4 deterministic repeats, 4/4 explicit polarity sign equivalence.
+- Independent annotation, native Windows integration and scientific validation remain pending. No source or raw animal data published, no stable release changed. See [Phase 6D5–D13 development audit](validation/PHASE6D5_D13_DEVELOPMENT_AUDIT.md).
+
 ## Private UI candidate v1.9.5.2 — 2026-12-18
 Private UI test candidate v1.9.5.2: simplified batch display, retained Amend protocol, underlying session fields and scientific methods. 203/203 built-in mathematical assertions passed; native Windows UI and full recording regression remain pending. Phase 6 scientific gate remains open.
 
