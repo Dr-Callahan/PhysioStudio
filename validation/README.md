@@ -26,3 +26,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D19
 [Phase 6D19 T-wave discrimination audit](PHASE6D19_T_WAVE_DISCRIMINATION.md): separate frozen morphology experiments and adverse recurring premature-beat challenge; both rejected. No independent accuracy claim or release.
+
+## Phase 6D20
+[Phase 6D20 pressure-context audit](PHASE6D20_PRESSURE_CONTEXT.md): routine and artifact association testing, immutable calculation regression, clock offset sensitivity and blinded development reference preparation. No production or independent annotation accuracy claim.
