@@ -1,5 +1,9 @@
 # Changelog
 
+## Phase 6D19 T-wave discrimination — 2026-12-29
+- D19 sharpness trial failed benefit (zero changes); D19b recurring monophasic morphology passed initial generated gates but D19c genuine premature-beat challenge removed 409 matched events and lost 818 correct interval identities across modes. Both rejected for automatic use. Nine development recordings checked; two unique unadjudicated suggestions, no data/production changes. [Phase 6D19 T-wave discrimination audit](validation/PHASE6D19_T_WAVE_DISCRIMINATION.md).
+- No release, new optional toggles or BP-derived timing. Existing reviewer retained; user reports interface works, native regression evidence remains pending.
+
 ## Phase 6D18 batch regression — 2026-12-29
 - D18 headless batch regression passed 558/558 research output slots (556 finite, two paired unavailable); eight disposable edits and undo, pressure re-pairing, same-process isolation, severe-gap withholding and no-bridge eligibility passed. Native UI integration and independent annotation pending; no release or automatic detector change. [Phase 6D18 batch regression](validation/PHASE6D18_BATCH_REGRESSION.md).
 - Actual baseline batch calculation function and single analysis core tested headlessly. Independent arithmetic and native pressure extrema checks passed. Native batch UI orchestration, persistence and exports not executed; private baseline unchanged.
