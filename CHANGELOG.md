@@ -1,5 +1,9 @@
 # Changelog
 
+## Phase 6D21 reference-first R-R scoring — 2026-12-29
+- D21 reference-first consecutive R-R scoring implemented and constructed tests passed (14 checks plus isolated full 17-window fixture); two separate reviewer submissions and adjudication required. All nine development hashes, 30,720 archived markers and 34 window-mode inventories verified; no actual independent swine labels received. Offline blinded reviewer prepared, mock-DOM passed, real browser launch unavailable. No detector alteration; reference gate pending. [Phase 6D21 reference-scoring audit](validation/PHASE6D21_REFERENCE_SCORING.md).
+- Existing human annotated audit reviewed without new waveforms; no new detector or release changes.
+
 ## Phase 6D20 pressure context and reference preparation — 2026-12-29
 - D20 pressure-context routine simulation gate and headless integrity checks passed (180/180 perfusing, 0/44 false candidates associated in routine traces; 24/44 false association under pressure artifact). All 30,720 existing markers and 558/558 research slots unchanged; clock offset sensitivity precludes automatic use. D20b prepared 17 blinded development windows; no independent labels yet. [Phase 6D20 pressure-context audit](validation/PHASE6D20_PRESSURE_CONTEXT.md).
 - No pressure-derived R-R or automatic eligibility; private baseline, fixed detector and held-out data unchanged.
