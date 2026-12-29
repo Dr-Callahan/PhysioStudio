@@ -11,3 +11,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D14
 [Phase 6D14 signed morphology audit](PHASE6D14_SIGNED_MORPHOLOGY.md): new frozen raw-morphology trial rejected; artificial biphasic T counterexample, excessive ambiguity burden, and unchanged real-development marker arrays. Scientific gate OPEN.
+
+## Phase 6D15
+[Phase 6D15 interval integrity and pressure audit](PHASE6D15_INTERVAL_INTEGRITY.md): frozen engineering trial, interval identity/timing and coverage, controlled perturbation comparisons, pressure feasibility and residual limitations. No independent accuracy claim or production changes.
