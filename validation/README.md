@@ -8,3 +8,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D5–D13
 [Phase 6D5–D13 detector development audit](PHASE6D5_D13_DEVELOPMENT_AUDIT.md): engineering results, rejected arms, fixed automatic pipeline, private archive reproducibility, and unresolved scientific gates. No independent animal annotation accuracy or new public software release.
+
+## Phase 6D14
+[Phase 6D14 signed morphology audit](PHASE6D14_SIGNED_MORPHOLOGY.md): new frozen raw-morphology trial rejected; artificial biphasic T counterexample, excessive ambiguity burden, and unchanged real-development marker arrays. Scientific gate OPEN.

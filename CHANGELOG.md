@@ -1,5 +1,10 @@
 # Changelog
 
+## Phase 6D14 experimental development — 2026-12-29
+- Native signed-lobe recovery evaluated against frozen specificity and benefit gates; rejected. Biphasic T counterexample and excessive ambiguity burden documented.
+- Fixed D13 automatic pipeline and private v1.9.5.2 unchanged; no new release or UI switches.
+- All 18 real-development record-mode marker arrays unchanged; no independent accuracy claim. [Phase 6D14 signed morphology audit](validation/PHASE6D14_SIGNED_MORPHOLOGY.md).
+
 ## Phase 6D13 experimental development — 2026-12-29
 - Archived D5–D13 development evidence summarized; baseline v1.9.5.2 source SHA-256 and D13 frozen manifests rechecked.
 - Automatic headless development chain: D9 corroboration, D10 move-only, D11 bank-only; no new feature toggles.
