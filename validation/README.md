@@ -20,3 +20,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D17
 [Phase 6D17 reviewer integrity and adversarial audit](PHASE6D17_REVIEWER_INTEGRITY.md): exact-sample state transaction and session-scoped controls, disposable replay, broader D16 counterexample, and unresolved downstream integration. No production or independent accuracy claim.
+
+## Phase 6D18
+[Phase 6D18 batch regression](PHASE6D18_BATCH_REGRESSION.md): actual headless batch/single numerical parity, disposable reviewer replay, pressure pairing, gap and isolation controls. GUI integration pending; no production or annotation accuracy claim.
