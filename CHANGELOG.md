@@ -1,5 +1,9 @@
 # Changelog
 
+## Phase 6D23 artifact sensitivity — 2026-12-29
+
+- D23 frozen artifact sensitivity audit: 197/198 planned calculation cases executed (one uniform shift out of bounds), 558/558 baseline slots and independent time-domain arithmetic passed; 18/18 severe-gap cases withheld. One missed marker changed median absolute RMSSD by 156.18% (5.704 ms), one extra by 56.99% (2.081 ms). Distributed 0.5% ±20 ms shifts changed median RMSSD by 24.02% while mean R-R stayed unchanged; interval flags missed all tested timing displacements. Small timing shifts created previously unavailable BRS values with only 1–2 accepted sequences and unchanged SAP in a post-hoc case. No detector, policy or release change; independent labels still pending. [Phase 6D23 artifact sensitivity audit](validation/PHASE6D23_ARTIFACT_SENSITIVITY.md).
+
 ## Phase 6D22 exact reviewer integration — 2026-12-29
 
 - D22 private experimental source integrates exact native ECG sample selection and local pressure re-pairing in the application reviewer; 9/9 headless controls, 18/18 development recording-mode combinations and 558/558 archived research slots passed, including eight disposable unadjudicated edits and undo. Detector and mathematical functions unchanged. Actual Windows UI, export and independent annotation validation pending; no release or promotion. [Phase 6D22 exact reviewer integration](validation/PHASE6D22_EXACT_REVIEWER_INTEGRATION.md).
