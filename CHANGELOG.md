@@ -1,5 +1,9 @@
 # Changelog
 
+## Phase 6D22 exact reviewer integration — 2026-12-29
+
+- D22 private experimental source integrates exact native ECG sample selection and local pressure re-pairing in the application reviewer; 9/9 headless controls, 18/18 development recording-mode combinations and 558/558 archived research slots passed, including eight disposable unadjudicated edits and undo. Detector and mathematical functions unchanged. Actual Windows UI, export and independent annotation validation pending; no release or promotion. [Phase 6D22 exact reviewer integration](validation/PHASE6D22_EXACT_REVIEWER_INTEGRATION.md).
+
 ## Phase 6D21 reference-first R-R scoring — 2026-12-29
 - D21 reference-first consecutive R-R scoring implemented and constructed tests passed (14 checks plus isolated full 17-window fixture); two separate reviewer submissions and adjudication required. All nine development hashes, 30,720 archived markers and 34 window-mode inventories verified; no actual independent swine labels received. Offline blinded reviewer prepared, mock-DOM passed, real browser launch unavailable. No detector alteration; reference gate pending. [Phase 6D21 reference-scoring audit](validation/PHASE6D21_REFERENCE_SCORING.md).
 - Existing human annotated audit reviewed without new waveforms; no new detector or release changes.
