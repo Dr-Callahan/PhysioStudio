@@ -32,3 +32,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D21
 [Phase 6D21 reference-scoring audit](PHASE6D21_REFERENCE_SCORING.md): actual reference intake and consecutive interval scoring engineering, prior annotated human audit, frozen baseline inventory, offline reviewer limitations. Awaiting real labels.
+
+## Phase 6D22
+[Phase 6D22 exact reviewer integration](PHASE6D22_EXACT_REVIEWER_INTEGRATION.md): private application candidate, exact sample selection, local pressure re-pairing, headless single/batch regression and limits.
