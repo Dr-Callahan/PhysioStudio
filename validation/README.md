@@ -29,3 +29,6 @@ Previously reported v1.9.4.7 results (171 mathematical checks, six protocol chec
 
 ## Phase 6D20
 [Phase 6D20 pressure-context audit](PHASE6D20_PRESSURE_CONTEXT.md): routine and artifact association testing, immutable calculation regression, clock offset sensitivity and blinded development reference preparation. No production or independent annotation accuracy claim.
+
+## Phase 6D21
+[Phase 6D21 reference-scoring audit](PHASE6D21_REFERENCE_SCORING.md): actual reference intake and consecutive interval scoring engineering, prior annotated human audit, frozen baseline inventory, offline reviewer limitations. Awaiting real labels.
