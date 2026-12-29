@@ -1,5 +1,9 @@
 # Changelog
 
+## Phase 6D24 native fiducial uncertainty — 2026-12-29
+
+- D24 ECG-only native fiducial review audit: 12/12 controls, 558/558 unchanged calculation slots, 5,920 generated exact markers unflagged and 17,760 artificial displacements flagged. In development replay, 139/139, 132/139 and 139/139 previously clear shifted anchors flagged at ±5/10/20 ms. Original full audit WITHHELD: 2,186/30,720 baseline ambiguity warnings (7.12%, worst 30.29%) exceeded frozen workload gates. Post-hoc hard-vs-ambiguity decomposition promising, not adopted. No marker or detector change; independent labels pending. [Phase 6D24 native fiducial audit](validation/PHASE6D24_FIDUCIAL_UNCERTAINTY.md).
+
 ## Phase 6D23 artifact sensitivity — 2026-12-29
 
 - D23 frozen artifact sensitivity audit: 197/198 planned calculation cases executed (one uniform shift out of bounds), 558/558 baseline slots and independent time-domain arithmetic passed; 18/18 severe-gap cases withheld. One missed marker changed median absolute RMSSD by 156.18% (5.704 ms), one extra by 56.99% (2.081 ms). Distributed 0.5% ±20 ms shifts changed median RMSSD by 24.02% while mean R-R stayed unchanged; interval flags missed all tested timing displacements. Small timing shifts created previously unavailable BRS values with only 1–2 accepted sequences and unchanged SAP in a post-hoc case. No detector, policy or release change; independent labels still pending. [Phase 6D23 artifact sensitivity audit](validation/PHASE6D23_ARTIFACT_SENSITIVITY.md).
